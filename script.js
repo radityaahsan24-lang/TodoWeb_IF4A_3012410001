@@ -115,5 +115,5 @@ btnTambah.addEventListener("click", function() {
 inputValue.addEventListener("keypress", function(event) {
     if (event.key === "Enter") {
         btnTambah.click();
-    }
+    } 
 });
