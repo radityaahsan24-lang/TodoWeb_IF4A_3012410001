@@ -200,3 +200,9 @@ li {
     text-decoration: line-through;
     opacity: 0.6;
 }
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
