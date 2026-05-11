@@ -176,3 +176,27 @@ li {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
     opacity: 0.9;
 }
+
+.statusBadge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-right: 10px;
+}
+
+.progressStatus {
+    background: #986101;
+    color: #fff;
+}
+
+.doneStatus {
+    background: #22c55e;
+    color: #fff;
+}
+
+.completed span {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
