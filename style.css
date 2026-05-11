@@ -93,3 +93,10 @@ input::placeholder {
     flex: 0 0 auto;
     background: linear-gradient(135deg, #22c55e, #15803d);
 }
+
+#btnTambahTodo:hover,
+.btnEdit:hover,
+.btnDelete:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
