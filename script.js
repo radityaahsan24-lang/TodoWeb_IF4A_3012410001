@@ -11,3 +11,15 @@ window.onload = function() {
         });
     }
 };
+
+function saveData() {
+    const semuaTugas = [];
+    document.querySelectorAll("#listTugas li").forEach(li => {
+        semuaTugas.push({
+            teks: li.querySelector("span").innerHTML,
+            tanggal: li.querySelector("small").innerHTML.replace("Mulai: ", ""),
+            selesai: li.querySelector("input[type='checkbox']").checked
+        });
+    });
+    localStorage.setItem("dataTugas", JSON.stringify(semuaTugas));
+}
