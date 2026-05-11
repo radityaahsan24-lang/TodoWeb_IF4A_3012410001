@@ -47,3 +47,14 @@ h3 {
     border-radius: 18px;
     background: rgba(30, 41, 59, 0.8);
 }
+
+input {
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    background: #f8fafc;
+    color: #0f172a;
+    font-size: 0.98rem;
+    outline: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
