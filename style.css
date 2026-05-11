@@ -170,3 +170,9 @@ li {
     font-weight: 600;
     transition: all 0.2s ease;
 }
+
+.btnEdit:hover, .btnDelete:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    opacity: 0.9;
+}
