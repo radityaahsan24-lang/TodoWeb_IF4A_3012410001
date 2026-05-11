@@ -37,3 +37,13 @@ h3 {
     color: #cbd5e1;
     font-weight: 500;
 }
+
+#formTodo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+    padding: 18px;
+    border-radius: 18px;
+    background: rgba(30, 41, 59, 0.8);
+}
