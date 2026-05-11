@@ -94,3 +94,20 @@ function tambahElemenTugas(teks, tanggal, statusSelesai) {
     listBaru.appendChild(btnHapus);
     daftarTugas.appendChild(listBaru);
 } 
+
+btnTambah.addEventListener("click", function() {
+    const taskValue = inputValue.value.trim();
+    const dateValue = inputDate.value;
+
+    if (taskValue === "" || dateValue === "") {
+        alert("Nama tugas dan tanggal tidak boleh kosong atau hanya berisi spasi!");
+        return;
+    }
+
+    tambahElemenTugas(taskValue, dateValue, false);
+    saveData();
+    
+    inputValue.value = "";
+    inputDate.value = "";
+    inputValue.focus();
+});
