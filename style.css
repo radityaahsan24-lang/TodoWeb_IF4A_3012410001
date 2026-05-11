@@ -64,3 +64,15 @@ input:focus {
     border-color: #38bdf8;
     box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.18);
 }
+
+input::placeholder {
+    color: #64748b;
+}
+
+#inputTask {
+    flex: 2 1 260px;
+}
+
+#inputDate {
+    flex: 1 1 180px;
+}
